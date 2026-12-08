@@ -4,57 +4,76 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>แนะนำตัว | พิทธวัฒน์ จันทร์แก้ว (เบสท์)</title>
-    <!-- ฟอนต์ Prompt สำหรับภาษาไทยที่ทันสมัย -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <!-- เชื่อมต่อไฟล์ CSS -->
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-    <div class="container">
-        <div class="bio-card">
-            <!-- ส่วนหัว: รูปโปรไฟล์ และ ชื่อ -->
+    <main class="container">
+        <div class="card">
+            <!-- Header & Profile Picture -->
             <header class="profile-header">
-                <div class="avatar-placeholder">
-                    <!-- หากต้องการใส่รูปจริง ให้ลบ <span> ออกแล้วเปิดใช้งานแท็ก <img> ด้านล่าง -->
-                    <!-- <img src="your-photo.jpg" alt="รูปโปรไฟล์ พิทธวัฒน์"> -->
-                    <span>รูปโปรไฟล์<br>(ใส่รูปของคุณที่นี่)</span>
+                <div class="avatar-placeholder" title="พื้นที่สำหรับใส่รูปโปรไฟล์">
+                    <span class="avatar-icon">🌸</span>
+                    <span class="avatar-text">รูปโปรไฟล์ของคุณ</span>
                 </div>
                 <h1>พิทธวัฒน์ จันทร์แก้ว</h1>
                 <p class="nickname">ชื่อเล่น: <strong>เบสท์ (Best)</strong></p>
-                
-                <div class="personal-tags">
-                    <span class="tag">อายุ 20 ปี</span>
-                    <span class="tag">เพศชาย</span>
+                <div class="badges">
+                    <span class="badge">อายุ 20 ปี</span>
+                    <span class="badge">เพศชาย</span>
                 </div>
             </header>
 
             <hr class="divider">
 
-            <!-- ส่วนข้อมูลการศึกษา -->
+            <!-- Education Section -->
             <section class="info-section">
                 <h2>🎓 การศึกษาปัจจุบัน</h2>
-                <div class="info-box">
-                    <p class="university">มหาวิทยาลัยเทคโนโลยีราชมงคลธัญบุรี</p>
-                    <ul class="edu-details">
-                        <li><strong>คณะ:</strong> วิทยาศาสตร์และเทคโนโลยี</li>
-                        <li><strong>สาขาวิชา:</strong> วิทยาการคอมพิวเตอร์</li>
-                        <li><strong>ชั้นปีที่:</strong> 3</li>
-                    </ul>
+                <ul class="info-list">
+                    <li><strong>มหาวิทยาลัย:</strong> มหาวิทยาลัยเทคโนโลยีราชมงคลธัญบุรี</li>
+                    <li><strong>คณะ:</strong> วิทยาศาสตร์และเทคโนโลยี</li>
+                    <li><strong>สาขาวิชา:</strong> วิทยาการคอมพิวเตอร์</li>
+                    <li><strong>ชั้นปีที่:</strong> 3</li>
+                </ul>
+            </section>
+
+            <hr class="divider">
+
+            <!-- Skills Section -->
+            <section class="info-section">
+                <h2>✨ ทักษะและความสามารถ</h2>
+                <div class="skills-grid">
+                    <span class="skill-tag">UX/UI Design</span>
+                    <span class="skill-tag">Frontend Developer</span>
+                    <span class="skill-tag">Graphic Design</span>
+                    <span class="skill-tag">Video Editing</span>
+                    <span class="skill-tag">Game Design</span>
                 </div>
             </section>
 
-            <!-- ส่วนทักษะความสามารถ -->
+            <hr class="divider">
+
+            <!-- Hobbies Section -->
             <section class="info-section">
-                <h2>💡 ทักษะความสามารถ (Skills)</h2>
-                <div class="skills-list">
-                    <span class="skill-badge">UX/UI Design</span>
-                </div>
+                <h2>🧸 งานอดิเรก</h2>
+                <p class="hobby-text">ทำอาหาร (Cooking), เขียนหนังสือ (Writing)</p>
+            </section>
+
+            <hr class="divider">
+
+            <!-- Contact Section -->
+            <section class="info-section">
+                <h2>💌 ช่องทางการติดต่อ</h2>
+                <ul class="contact-list">
+                    <li><span>เบอร์โทรศัพท์:</span> -</li>
+                    <li><span>Line:</span> -</li>
+                    <li><span>Facebook:</span> -</li>
+                    <li><span>Email:</span> -</li>
+                </ul>
             </section>
         </div>
-    </div>
-
+    </main>
 </body>
 </html>

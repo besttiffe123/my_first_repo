@@ -13,4 +13,17 @@ Major: Computer Science
 Year: 3rd Year
 ---
 **Skill**
-UX/UI Design
+-UX/UI Design
+-Frontend developer
+-Graphic design
+-Video editing
+-Game design
+---
+**Contact**
+PhonNumber:-
+Line:-
+Facebook:-
+Email:-
+---
+**More about me**
+Hobby:Cooking, Writing
