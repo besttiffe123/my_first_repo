@@ -1,0 +1,161 @@
+/* ตั้งค่าพื้นฐาน */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Prompt', sans-serif;
+    background: linear-gradient(135deg, #f0f4f8 0%, #d9e2ec 100%);
+    color: #102a43;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 520px;
+}
+
+/* การ์ดหลัก */
+.bio-card {
+    background-color: #ffffff;
+    border-radius: 20px;
+    padding: 40px 32px;
+    box-shadow: 0 12px 30px rgba(16, 42, 67, 0.08);
+    transition: transform 0.3s ease;
+}
+
+/* ส่วนหัวและรูปโปรไฟล์ */
+.profile-header {
+    text-align: center;
+}
+
+.avatar-placeholder {
+    width: 140px;
+    height: 140px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    background-color: #f8fafc;
+    border: 3px dashed #9fb3c8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #627d98;
+    font-size: 0.85rem;
+    text-align: center;
+    overflow: hidden;
+}
+
+.avatar-placeholder img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profile-header h1 {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #102a43;
+    margin-bottom: 4px;
+}
+
+.nickname {
+    font-size: 1.05rem;
+    color: #486581;
+    margin-bottom: 16px;
+}
+
+.personal-tags {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.tag {
+    background-color: #f0f4f8;
+    color: #334e68;
+    padding: 5px 14px;
+    border-radius: 50px;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+/* เส้นคั่น */
+.divider {
+    border: none;
+    height: 1px;
+    background-color: #e6eef5;
+    margin: 28px 0;
+}
+
+/* หัวข้อย่อย */
+.info-section {
+    margin-bottom: 24px;
+}
+
+.info-section:last-child {
+    margin-bottom: 0;
+}
+
+.info-section h2 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #243b53;
+    margin-bottom: 12px;
+}
+
+/* กล่องข้อมูลการศึกษา */
+.info-box {
+    background-color: #f8fafc;
+    border-left: 4px solid #2b6cb0;
+    padding: 16px 20px;
+    border-radius: 0 12px 12px 0;
+}
+
+.university {
+    font-weight: 600;
+    font-size: 1.05rem;
+    color: #102a43;
+    margin-bottom: 8px;
+}
+
+.edu-details {
+    list-style: none;
+    font-size: 0.95rem;
+    color: #486581;
+    line-height: 1.7;
+}
+
+/* ป้ายทักษะ */
+.skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skill-badge {
+    background: linear-gradient(135deg, #2b6cb0 0%, #3182ce 100%);
+    color: #ffffff;
+    padding: 8px 18px;
+    border-radius: 10px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    letter-spacing: 0.3px;
+    box-shadow: 0 4px 10px rgba(43, 108, 176, 0.25);
+}
+
+/* รองรับหน้าจอมือถือ */
+@media (max-width: 480px) {
+    .bio-card {
+        padding: 30px 20px;
+    }
+
+    .profile-header h1 {
+        font-size: 1.5rem;
+    }
+}

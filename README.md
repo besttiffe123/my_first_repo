@@ -1,2 +1,16 @@
 # my_first_repo
-For Ai
+Self-Bio webpage In Thai
+-----
+place holder for self Pictur
+
+FullName:Pitthawat Chankaew (Nick name: Best)
+age:20 Gender:Male
+---
+**Currently studying**
+At: Rajamangala University of Technology Thanyaburi
+Faculty: Science and Technology
+Major: Computer Science
+Year: 3rd Year
+---
+**Skill**
+UX/UI Design
